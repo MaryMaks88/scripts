@@ -1,4 +1,6 @@
 # Shell scripts
 
-- backup.sh - creates a backup archive for indicated folder
-- report.sh - counts the installs in logs 
+ - backup.sh - creates a backup archive of the specified folder
+	./backup.sh <folder>
+	
+ - report.sh - counts install entries in the dpkg log
